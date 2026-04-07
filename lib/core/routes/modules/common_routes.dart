@@ -1,6 +1,7 @@
 import 'package:go_router/go_router.dart';
 import 'package:mahe/core/routes/router_constants.dart';
 import 'package:mahe/core/shared/bottom_nav/presentation/bottom_nav_screen.dart';
+import 'package:mahe/features/classifieds/presentation/screens/classified_detail_screen.dart';
 import 'package:mahe/features/home/presentation/screens/splash_screen.dart';
 import 'package:mahe/features/shops/presentation/screens/shop_categories.dart';
 import 'package:mahe/features/shops/presentation/screens/shop_details_screen.dart';
@@ -48,6 +49,13 @@ final List<GoRoute> commonRoutes = [
     builder: (context, state) {
       final id = state.extra as int;
       return TourismDetailsScreen(id: id);
+    },
+  ),
+  GoRoute(
+    path: '/classifiedScreen',
+    name: RouteConstants.classifiedScreen,
+    builder: (context, state) {
+      return ClassifiedScreen();
     },
   ),
 ];

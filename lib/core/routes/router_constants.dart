@@ -6,4 +6,5 @@ class RouteConstants {
   static const String shopDetailScreen = 'shopDetailScreen';
   static const String shopList = 'shopList';
   static const String tourismDetailScreen = 'tourismDetailScreen';
+  static const String classifiedScreen = 'classifiedScreen';
 }

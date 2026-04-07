@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:lucide_icons/lucide_icons.dart';
 import 'package:mahe/core/shared/bottom_nav/controller/bottom_navbar_controller.dart';
 import 'package:mahe/core/theme/colors/app_colors.dart';
-import 'package:mahe/features/collectives/presentation/screens/collective_screen.dart';
+import 'package:mahe/features/classifieds/presentation/screens/collective_screen.dart';
 import 'package:mahe/features/home/presentation/screens/home_screen.dart';
 import 'package:mahe/features/shops/presentation/screens/shop_screen.dart';
 import 'package:mahe/features/toursims/presentation/screens/tourism_screen.dart';

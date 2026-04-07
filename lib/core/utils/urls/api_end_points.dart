@@ -10,4 +10,5 @@ class ApiEndpoints {
   static const String getShopDetails = "/public/shop";
   static const String getFilterdByArea = "/public/shops";
   static const String getTourismPlaces = "/public/tourism";
+  static const String getClassifiedCategory = "/public/classified-categories";
 }

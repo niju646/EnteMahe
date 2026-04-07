@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:lucide_icons/lucide_icons.dart';
-import 'package:mahe/features/collectives/presentation/widgets/common_category_card.dart';
+import 'package:mahe/core/routes/router_constants.dart';
+import 'package:mahe/features/classifieds/presentation/widgets/common_category_card.dart';
 
 class CollectiveScreen extends StatelessWidget {
   const CollectiveScreen({super.key});
@@ -35,10 +37,12 @@ class CollectiveScreen extends StatelessWidget {
           ),
           SizedBox(height: 20),
           CommonCategoryCard(
-            label: "Shops",
+            label: "Classifieds",
             icon: LucideIcons.store,
             color: Colors.orange,
-            onTap: () {},
+            onTap: () {
+              context.pushNamed(RouteConstants.classifiedScreen);
+            },
           ),
           GridView.builder(
             itemCount: 5,
